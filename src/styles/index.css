@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+@layer components {
+  .vital-card {
+    @apply bg-gradient-to-br from-slate-800 to-slate-900 rounded-lg p-6 border border-slate-700 shadow-lg;
+  }
+
+  .vital-label {
+    @apply text-slate-400 uppercase text-sm font-light tracking-wide;
+  }
+
+  .vital-value {
+    @apply text-4xl font-bold mt-3;
+  }
+
+  .vital-unit {
+    @apply text-slate-400 text-lg font-light ml-2;
+  }
+
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .chart-container {
+    @apply bg-slate-800 rounded-lg p-4 border border-slate-700 shadow-lg;
+  }
+
+  .diagnostic-box {
+    @apply bg-slate-800 rounded-lg p-4 border border-slate-700;
+  }
+}

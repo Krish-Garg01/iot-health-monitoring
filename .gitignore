@@ -1,0 +1,163 @@
+# ============================================================
+# Python Virtual Environments
+# ============================================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================================
+# Python Cache
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.cover
+.hypothesis/
+.pytest_cache/
+*.prof
+
+# ============================================================
+# Node.js & Frontend
+# ============================================================
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+build/
+.next/
+out/
+.nuxt/
+coverage/
+.cache/
+
+# ============================================================
+# IDE & Editors
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Environment Variables
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+debug.log
+logs/
+
+# ============================================================
+# Arduino/Hardware
+# ============================================================
+*.bak
+*.tmp
+*.o
+*.elf
+build-*
+*.hex
+
+# ============================================================
+# OS Files
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# IDE Directories
+# ============================================================
+.vscode/
+.idea/
+*.code-workspace
+
+# ============================================================
+# Dependencies & Packages
+# ============================================================
+# Python pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================================
+# Testing
+# ============================================================
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================
+# mypy
+# ============================================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================================
+# Database
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================
+# Temporary Files
+# ============================================================
+tmp/
+temp/
+*.tmp
+*.temp
